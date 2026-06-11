@@ -1,0 +1,9 @@
+// Dhruv gupta 0905CS241087
+#include <stdio.h>
+
+int main() {
+    int n=150;
+    if(n>=100 && n<=999) printf("3-digit number\n");
+    else printf("Not a 3-digit number\n");
+    return 0;
+}\n
